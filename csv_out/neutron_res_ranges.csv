@@ -1,0 +1,873 @@
+nuclide,range,EL_eV,EH_eV,LRU,LRF,formalism,NRO,NAPS,SPI,AP,n_L,n_resonances,status
+n-1,1,1e-05,50000000.0,0,0,scattering radius only,0,0,0.5,-1.85,0,0,ok
+H-1,1,1e-05,100000.0,0,0,scattering radius only,0,0,0.5,1.275246,0,0,ok
+H-2,1,1e-05,100000000.0,0,0,scattering radius only,0,0,1.0,0.51977,0,0,ok
+H-3,1,1e-05,20000000.0,0,0,scattering radius only,0,0,0.5,0.3639897,0,0,ok
+He-3,1,0.025,1000000.0,0,0,scattering radius only,0,0,0.5,0.5132265,0,0,ok
+He-4,1,1e-05,100000.0,0,0,scattering radius only,0,0,0.0,0.24579,0,0,ok
+Li-6,1,1e-05,100000.0,0,0,scattering radius only,0,0,1.0,0.2439187,0,0,ok
+Li-7,1,1e-05,100000.0,0,0,scattering radius only,0,0,1.5,0.2778311,0,0,ok
+Be-7,1,1e-05,200.0,0,0,scattering radius only,0,0,1.5,1.2317,0,0,ok
+Be-9,1,1e-05,20000000.0,0,0,scattering radius only,0,0,1.5,0.6994,0,0,ok
+B-10,1,1e-05,10000.0,0,0,scattering radius only,0,0,3.0,0.4097297,0,0,ok
+B-11,1,1e-05,100000.0,0,0,scattering radius only,0,0,1.5,0.6206085,0,0,ok
+C-12,1,1e-05,100000.0,0,0,scattering radius only,0,0,0.0,0.6146927,0,0,ok
+C-13,1,1e-05,100000.0,0,0,scattering radius only,0,0,0.0,0.583245,0,0,ok
+N-14,1,1e-05,1000.0,0,0,scattering radius only,0,0,1.0,0.8863659,0,0,ok
+N-15,1,1e-05,1000.0,0,0,scattering radius only,0,0,0.5,0.5929,0,0,ok
+O-16,1,1e-05,150000000.0,0,0,scattering radius only,0,0,0.0,0.5494627,0,0,ok
+O-17,1,1e-05,100000.0,0,0,scattering radius only,0,0,0.0,0.578,0,0,ok
+O-18,1,1e-05,3150000.0,0,0,scattering radius only,0,0,0.0,0.41,0,0,ok
+F-19,1,1e-05,20000000.0,0,0,scattering radius only,0,0,0.5,0.536,0,0,ok
+Ne-20,1,1e-05,2201000.0,1,2,MLBW,0,1,0.0,0.52,3,13,ok
+Ne-21,1,1e-05,347219.7,1,2,MLBW,0,1,1.5,0.51,2,40,ok
+Ne-21,2,347219.7,417358.2,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ne-22,1,1e-05,1261834.0,1,2,MLBW,0,1,0.0,0.515,2,21,ok
+Ne-22,2,1261834.0,2057181.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Na-22,1,1e-05,15000.0,1,2,MLBW,0,0,3.0,0.57,1,1,ok
+Na-22,2,15000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Na-23,1,600.0,500000.0,1,2,MLBW,0,0,1.5,0.541,3,23,ok
+Mg-24,1,1e-05,520000.0,1,2,MLBW,0,0,0.0,0.54,3,28,ok
+Mg-25,1,1e-05,220000.0,1,2,MLBW,0,0,2.5,0.4,2,10,ok
+Mg-26,1,1e-05,450000.0,1,2,MLBW,0,0,0.0,0.43,2,6,ok
+Al-26m,1,1e-05,512806.3,1,2,MLBW,0,1,0.0,0.399503,1,24,ok
+Al-27,1,1e-05,845000.0,1,3,Reich-Moore,0,1,2.5,0.43226,3,79,ok
+Si-28,1,1e-05,1750000.0,1,7,R-matrix limited,0,1,,,0,0,LRF=7 (R-matrix limited) not parsed
+Si-29,1,1e-05,1300000.0,1,7,R-matrix limited,0,1,,,0,0,LRF=7 (R-matrix limited) not parsed
+Si-30,1,1e-05,1500000.0,1,7,R-matrix limited,0,1,,,0,0,LRF=7 (R-matrix limited) not parsed
+Si-31,1,1e-05,1000.0,1,2,MLBW,1,0,1.5,0.0,1,4,ok
+Si-32,1,1e-05,764905.5,1,2,MLBW,0,1,0.0,0.428103,1,3,ok
+P-31,1,1e-05,20000000.0,0,0,scattering radius only,0,0,0.5,0.571,0,0,ok
+S-32,1,1e-05,1565850.0,1,2,MLBW,0,0,0.0,0.392,3,83,ok
+S-33,1,1e-05,260000.0,1,2,MLBW,0,0,1.5,0.385,1,9,ok
+S-34,1,1e-05,480000.0,1,2,MLBW,0,0,0.0,0.36,2,9,ok
+S-35,1,1e-05,217715.9,1,2,MLBW,0,1,1.5,0.441071,2,31,ok
+S-35,2,217715.9,1556646.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+S-36,1,0.0,0.0,0,0,scattering radius only,0,0,0.0,0.414721,0,0,ok
+Cl-35,1,1e-05,1200000.0,1,7,R-matrix limited,0,0,,,0,0,LRF=7 (R-matrix limited) not parsed
+Cl-36,1,1e-05,48320.38,1,2,MLBW,0,1,2.0,0.445228,2,30,ok
+Cl-36,2,48320.38,780557.6,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cl-37,1,1e-05,1200000.0,1,3,Reich-Moore,0,0,1.5,0.33651,2,149,ok
+Ar-36,1,1e-05,46500.0,1,2,MLBW,0,0,0.0,0.26,1,2,ok
+Ar-36,2,46500.0,1200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ar-37,1,1e-05,64085.4,1,2,MLBW,0,1,1.5,0.449309,2,32,ok
+Ar-37,2,64085.4,1395722.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ar-38,1,1e-05,300000.0,1,2,MLBW,0,0,0.0,0.26,1,2,ok
+Ar-38,2,300000.0,1200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ar-39,1,1e-05,1000.0,1,2,MLBW,1,0,3.5,0.0,1,4,ok
+Ar-40,1,1e-05,1497740.0,1,3,Reich-Moore,0,1,0.0,0.35,4,209,ok
+Ar-41,1,1e-05,39828.96,1,2,MLBW,0,1,3.5,0.464933,2,35,ok
+Ar-41,2,39828.96,165627.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+K-39,1,1e-05,1000000.0,1,3,Reich-Moore,0,0,1.5,0.208194,2,363,ok
+K-40,1,0.0,0.0,0,0,scattering radius only,0,0,4.0,0.429547,0,0,ok
+K-41,1,1e-05,1000000.0,1,3,Reich-Moore,0,0,1.5,0.318426,2,341,ok
+Ca-40,1,1e-05,1500000.0,1,7,R-matrix limited,0,1,,,0,0,LRF=7 (R-matrix limited) not parsed
+Ca-41,1,1e-05,1000.0,1,2,MLBW,1,0,3.5,0.0,1,4,ok
+Ca-42,1,1e-05,300000.0,1,2,MLBW,0,0,0.0,0.36,2,54,ok
+Ca-43,1,1e-05,40000.0,1,2,MLBW,0,0,3.5,0.36,2,26,ok
+Ca-44,1,1e-05,500000.0,1,2,MLBW,0,0,0.0,0.36,2,39,ok
+Ca-45,1,1e-05,41554.68,1,2,MLBW,0,1,3.5,0.479572,2,33,ok
+Ca-45,2,41554.68,172507.5,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ca-46,1,1e-05,200000000.0,0,0,scattering radius only,0,0,0.0,0.30289,0,0,ok
+Ca-47,1,1e-05,112251.2,1,2,MLBW,0,1,3.5,0.486567,2,32,ok
+Ca-47,2,112251.2,1993395.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ca-48,1,1e-05,500000.0,1,2,MLBW,0,0,0.0,0.36,2,6,ok
+Sc-45,1,1e-05,96940.0,1,2,MLBW,0,0,3.5,0.464,2,191,ok
+Ti-46,1,1e-05,363280.0,1,2,MLBW,0,0,0.0,0.35,2,109,ok
+Ti-47,1,1e-05,74900.0,1,2,MLBW,0,0,2.5,0.36,2,38,ok
+Ti-48,1,1e-05,400000.0,1,3,Reich-Moore,0,1,0.0,0.42,3,120,ok
+Ti-49,1,1e-05,241100.0,1,2,MLBW,0,0,3.5,0.43,2,67,ok
+Ti-50,1,1e-05,587000.0,1,2,MLBW,0,0,0.0,0.45,3,32,ok
+V-49,1,1e-05,7109.404,1,2,MLBW,0,1,3.5,0.493366,2,37,ok
+V-49,2,7109.404,89732.61,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+V-50,1,1e-05,42500.0,1,2,MLBW,0,0,6.0,0.51,1,17,ok
+V-51,1,1e-05,200000.0,1,7,R-matrix limited,0,0,,,0,0,LRF=7 (R-matrix limited) not parsed
+Cr-50,1,1e-05,783000.0,1,3,Reich-Moore,0,1,0.0,0.523866,3,393,ok
+Cr-51,1,1e-05,50968.34,1,2,MLBW,0,1,3.5,0.499982,2,54,ok
+Cr-51,2,50968.34,741609.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cr-52,1,1e-05,1430000.0,1,3,Reich-Moore,0,1,0.0,0.5340243,3,392,ok
+Cr-53,1,1e-05,564000.0,1,3,Reich-Moore,0,1,1.5,0.523866,2,351,ok
+Cr-54,1,1e-05,834000.0,1,3,Reich-Moore,0,1,0.0,0.55125,3,118,ok
+Mn-54,1,1e-05,13439.99,1,2,MLBW,0,1,3.0,0.50959,2,36,ok
+Mn-54,2,13439.99,54321.3,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Mn-55,1,1e-05,125000.0,1,3,Reich-Moore,0,1,2.5,0.5365,2,187,ok
+Mn-55,2,125000.0,1000000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Fe-54,1,1e-05,1036000.0,1,7,R-matrix limited,0,1,,,0,0,LRF=7 (R-matrix limited) not parsed
+Fe-55,1,1e-05,29658.74,1,2,MLBW,0,1,1.5,0.512713,2,31,ok
+Fe-55,2,29658.74,407305.8,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Fe-56,1,1e-05,850000.0,1,3,Reich-Moore,0,1,0.0,0.5444,3,312,ok
+Fe-57,1,1e-05,190000.0,1,7,R-matrix limited,0,0,,,0,0,LRF=7 (R-matrix limited) not parsed
+Fe-58,1,1e-05,350000.0,1,3,Reich-Moore,0,0,0.0,0.5226,5,262,ok
+Fe-58,2,350000.0,3000000.0,2,1,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Co-58,1,1e-05,3000.0,1,2,MLBW,0,0,2.0,0.673,1,10,ok
+Co-58,2,3000.0,24900.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Co-58m,1,1e-05,500.0,1,2,MLBW,0,0,5.0,0.65,1,1,ok
+Co-59,1,1e-05,100000.0,1,3,Reich-Moore,0,1,3.5,0.6672,2,165,ok
+Ni-58,1,1e-05,812000.0,1,3,Reich-Moore,0,1,0.0,0.63035,3,493,ok
+Ni-59,1,1e-05,10000.0,1,2,MLBW,0,0,1.5,0.64,2,9,ok
+Ni-59,2,10000.0,300000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ni-60,1,1e-05,800000.0,1,3,Reich-Moore,0,1,0.0,0.6,3,480,ok
+Ni-61,1,1e-05,57000.0,1,2,MLBW,0,0,1.5,0.64,2,57,ok
+Ni-62,1,1e-05,600000.0,1,2,MLBW,0,0,0.0,0.678,2,79,ok
+Ni-62,2,600000.0,1000000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ni-63,1,1e-05,28137.66,1,2,MLBW,0,1,0.5,0.536431,2,25,ok
+Ni-63,2,28137.66,86278.5,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ni-64,1,1e-05,553000.0,1,2,MLBW,0,0,0.0,0.64,2,63,ok
+Cu-63,1,1e-05,100000.0,1,7,R-matrix limited,0,0,,,0,0,LRF=7 (R-matrix limited) not parsed
+Cu-64,1,1e-05,1000.0,1,2,MLBW,1,0,1.0,0.0,1,4,ok
+Cu-65,1,1e-05,100000.0,1,7,R-matrix limited,0,0,,,0,0,LRF=7 (R-matrix limited) not parsed
+Zn-64,1,1e-05,130000.0,1,2,MLBW,0,0,0.0,0.67,3,404,ok
+Zn-64,2,130000.0,800000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zn-65,1,140.0,110000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zn-66,1,1e-05,140000.0,1,2,MLBW,0,0,0.0,0.62,3,397,ok
+Zn-66,2,140000.0,800000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zn-67,1,1e-05,70000.0,1,2,MLBW,0,0,2.5,0.65,2,503,ok
+Zn-67,2,70000.0,180000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zn-68,1,1e-05,110000.0,1,2,MLBW,0,0,0.0,0.65,3,291,ok
+Zn-68,2,110000.0,800000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zn-69,1,1e-05,1000.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Zn-70,1,1e-05,210000.0,1,2,MLBW,0,0,0.0,0.597,2,120,ok
+Zn-70,2,210000.0,800000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ga-69,1,1e-05,4500.0,1,2,MLBW,0,0,1.5,0.67,2,27,ok
+Ga-70,1,1e-05,1000.0,1,2,MLBW,1,0,1.0,0.0,1,4,ok
+Ga-71,1,1e-05,5600.0,1,2,MLBW,0,0,1.5,0.67,2,30,ok
+Ge-70,1,1e-05,14000.0,1,2,MLBW,0,0,0.0,0.705,2,21,ok
+Ge-70,2,14000.0,1054000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ge-71,1,1e-05,1366.669,1,2,MLBW,0,1,0.5,0.558217,2,28,ok
+Ge-71,2,1366.669,173193.6,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ge-72,1,1e-05,12000.0,1,2,MLBW,0,0,0.0,0.65,2,17,ok
+Ge-72,2,12000.0,701096.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ge-73,1,1e-05,8630.0,1,2,MLBW,0,0,4.5,0.65,2,49,ok
+Ge-73,2,8630.0,13680.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ge-74,1,1e-05,6000.0,1,2,MLBW,0,0,0.0,0.65,1,11,ok
+Ge-74,2,6000.0,604000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ge-75,1,1e-05,1000.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Ge-76,1,1e-05,30000.0,1,2,MLBW,0,0,0.0,0.65,1,10,ok
+Ge-76,2,30000.0,570400.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+As-73,1,1e-05,800.985,1,3,Reich-Moore,0,1,1.5,0.563404,1,25,ok
+As-74,1,1e-05,55.0,1,2,MLBW,0,0,2.0,0.67,1,3,ok
+As-74,2,55.0,173500.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+As-75,1,1e-05,9700.0,1,2,MLBW,0,0,1.5,0.67,2,250,ok
+As-75,2,9700.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Se-74,1,1e-05,2600.0,1,2,MLBW,0,0,0.0,0.75,2,9,ok
+Se-74,2,2600.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Se-75,1,1e-05,165.9282,1,2,MLBW,0,1,2.5,0.568498,2,33,ok
+Se-75,2,165.9282,111263.1,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Se-76,1,1e-05,9000.0,1,2,MLBW,0,0,0.0,0.75,2,22,ok
+Se-76,2,9000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Se-77,1,1e-05,2700.0,1,2,MLBW,0,0,0.5,0.75,2,38,ok
+Se-77,2,2700.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Se-78,1,1e-05,12000.0,1,2,MLBW,0,0,0.0,0.83,2,21,ok
+Se-78,2,12000.0,600000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Se-79,1,38.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Se-80,1,1e-05,10000.0,1,2,MLBW,0,0,0.0,0.75,2,16,ok
+Se-80,2,10000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Se-81,1,1e-05,1000.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Se-82,1,1e-05,30000.0,1,2,MLBW,0,0,0.0,0.67,2,7,ok
+Se-82,2,30000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Br-79,1,1e-05,5500.0,1,2,MLBW,0,0,1.5,0.661,1,342,ok
+Br-79,2,5500.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Br-80,1,1e-05,100.0,1,2,MLBW,1,0,1.0,0.0,1,4,ok
+Br-81,1,1e-05,16000.0,1,2,MLBW,0,0,1.5,0.69,2,209,ok
+Br-81,2,16000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Kr-78,1,1e-05,800.0,1,2,MLBW,0,0,0.0,0.662,1,4,ok
+Kr-78,2,800.0,1000000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Kr-79,1,1e-05,100.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Kr-80,1,1e-05,1000.0,1,2,MLBW,0,0,0.0,0.661,1,11,ok
+Kr-80,2,1000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Kr-81,1,1e-05,139.3622,1,2,MLBW,0,1,3.5,0.583256,2,30,ok
+Kr-81,2,139.3622,49074.3,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Kr-82,1,1e-05,40.0,1,2,MLBW,0,0,0.0,0.74,1,2,ok
+Kr-82,2,40.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Kr-83,1,1e-05,272.0,1,2,MLBW,0,0,4.5,0.703,1,3,ok
+Kr-83,2,272.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Kr-84,1,1e-05,20000.0,1,2,MLBW,0,0,0.0,0.69,2,68,ok
+Kr-84,2,20000.0,500000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Kr-85,1,1e-05,1800.0,1,2,MLBW,0,0,4.5,0.7,1,8,ok
+Kr-85,2,1800.0,308460.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Kr-86,1,1e-05,950000.0,1,3,Reich-Moore,0,0,0.0,0.78,3,206,ok
+Rb-85,1,1e-05,8468.0,1,2,MLBW,0,0,2.5,0.72,2,291,ok
+Rb-85,2,8468.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Rb-86,1,1e-05,3000.0,1,2,MLBW,0,0,2.0,0.66,2,65,ok
+Rb-86,2,3000.0,562470.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Rb-87,1,1e-05,12460.0,1,2,MLBW,0,0,1.5,0.71,2,30,ok
+Rb-87,2,12460.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sr-84,1,1e-05,3400.0,1,2,MLBW,0,0,0.0,0.706,2,11,ok
+Sr-84,2,3400.0,802740.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sr-85,1,1e-05,100.0,1,2,MLBW,1,0,4.5,0.0,1,4,ok
+Sr-86,1,1e-05,30000.0,1,2,MLBW,0,0,0.0,0.622842,2,32,ok
+Sr-86,2,30000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sr-87,1,1e-05,14080.0,1,2,MLBW,0,0,4.5,0.711,2,116,ok
+Sr-87,2,14080.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sr-88,1,1e-05,950000.0,1,7,R-matrix limited,0,0,,,0,0,LRF=7 (R-matrix limited) not parsed
+Sr-89,1,1400.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sr-90,1,6000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Y-89,1,1e-05,45000.0,1,2,MLBW,0,0,0.5,0.674,2,401,ok
+Y-90,1,1e-05,10000.0,1,2,MLBW,0,0,2.0,0.7,2,34,ok
+Y-90,2,10000.0,204780.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Y-91,1,380.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zr-90,1,1e-05,200000.0,1,2,MLBW,0,0,0.0,0.716,3,113,ok
+Zr-90,2,200000.0,1780460.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zr-91,1,1e-05,26150.0,1,2,MLBW,0,0,2.5,0.72,2,153,ok
+Zr-91,2,26150.0,1000000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zr-92,1,1e-05,121000.0,1,2,MLBW,0,0,0.0,0.72,2,101,ok
+Zr-92,2,121000.0,944725.9,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zr-93,1,1e-05,6800.0,1,2,MLBW,0,0,2.5,0.72,2,51,ok
+Zr-93,2,6800.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zr-94,1,1e-05,89400.0,1,2,MLBW,0,0,0.0,0.72,2,72,ok
+Zr-94,2,89400.0,918750.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zr-95,1,125.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Zr-96,1,1e-05,96000.0,1,2,MLBW,0,0,0.0,0.64,2,30,ok
+Zr-96,2,96000.0,1598280.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Nb-93,1,1e-05,7000.0,1,2,MLBW,0,0,4.5,0.71,2,201,ok
+Nb-93,2,7000.0,600000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Nb-94,1,1e-05,28.0,1,2,MLBW,0,0,6.0,0.7,1,3,ok
+Nb-94,2,28.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Nb-95,1,25.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Mo-92,1,1e-05,40000.0,1,2,MLBW,0,0,0.0,0.7,2,60,ok
+Mo-92,2,40000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Mo-93,1,1e-05,2995.54,1,2,MLBW,0,1,2.5,0.611,2,45,ok
+Mo-93,2,2995.54,933847.2,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Mo-94,1,1e-05,20000.0,1,2,MLBW,0,0,0.0,0.69,2,55,ok
+Mo-94,2,20000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Mo-95,1,1e-05,2141.2,1,2,MLBW,0,0,2.5,0.7,2,57,ok
+Mo-95,2,2141.2,206268.5,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Mo-96,1,1e-05,19000.0,1,2,MLBW,0,0,0.0,0.7,2,75,ok
+Mo-96,2,19000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Mo-97,1,1e-05,2000.0,1,2,MLBW,0,0,2.5,0.69,2,66,ok
+Mo-97,2,2000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Mo-98,1,1e-05,32000.0,1,2,MLBW,0,0,0.0,0.69,2,158,ok
+Mo-98,2,32000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Mo-99,1,24.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Mo-100,1,1e-05,26000.0,1,2,MLBW,0,0,0.0,0.69,2,124,ok
+Mo-100,2,26000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Tc-98,1,1e-05,4374.691,1,2,MLBW,0,1,6.0,0.621458,2,86,ok
+Tc-98,2,4374.691,21582.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Tc-99,1,1e-05,6380.0,1,2,MLBW,0,0,4.5,0.715,2,536,ok
+Tc-99,2,6380.0,140340.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ru-96,1,200.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ru-97,1,1e-05,491.8234,1,2,MLBW,0,1,2.5,0.619339,2,32,ok
+Ru-97,2,491.8234,187327.8,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ru-98,1,140.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ru-99,1,1e-05,1000.0,1,2,MLBW,0,0,2.5,0.61,1,40,ok
+Ru-99,2,1000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ru-100,1,1e-05,12000.0,1,2,MLBW,0,0,0.0,0.63,2,88,ok
+Ru-100,2,12000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ru-101,1,1e-05,1035.4,1,2,MLBW,0,0,2.5,0.6525463,2,49,ok
+Ru-101,2,1035.4,128490.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ru-102,1,1e-05,13400.0,1,2,MLBW,0,0,0.0,0.63,2,145,ok
+Ru-102,2,13400.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ru-103,1,1e-05,350.0,1,2,MLBW,0,0,1.5,0.6565,1,8,ok
+Ru-103,2,350.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ru-104,1,1e-05,11120.0,1,2,MLBW,0,0,0.0,0.61,2,114,ok
+Ru-104,2,11120.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ru-105,1,1e-05,100000.0,0,0,scattering radius only,0,0,6.0,0.660113,0,0,ok
+Ru-106,1,500.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Rh-103,1,1e-05,8000.0,1,7,R-matrix limited,0,1,,,0,0,LRF=7 (R-matrix limited) not parsed
+Rh-104,1,1e-05,100.0,1,2,MLBW,1,0,1.0,0.0,1,4,ok
+Rh-105,1,1e-05,7.5,1,2,MLBW,0,0,3.5,0.62,1,2,ok
+Rh-105,2,7.5,140000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pd-102,1,1e-05,820.0,1,2,MLBW,0,0,0.0,0.67,1,4,ok
+Pd-103,1,1e-05,141.8445,1,2,MLBW,0,1,2.5,0.631842,2,36,ok
+Pd-103,2,141.8445,117548.6,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pd-104,1,1e-05,7500.0,1,2,MLBW,0,0,0.0,0.6583388,2,122,ok
+Pd-105,1,1e-05,2053.5,1,2,MLBW,0,0,2.5,0.66,2,200,ok
+Pd-105,2,2053.5,283207.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pd-106,1,1e-05,6000.0,1,2,MLBW,0,0,0.0,0.65,2,86,ok
+Pd-107,1,1e-05,1000.0,1,2,MLBW,0,0,2.5,0.65,1,138,ok
+Pd-107,2,1000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pd-108,1,1e-05,5500.0,1,2,MLBW,0,0,0.0,0.69,2,77,ok
+Pd-109,1,1e-05,100.0,1,2,MLBW,1,0,2.5,0.0,1,4,ok
+Pd-110,1,1e-05,6800.0,1,2,MLBW,0,0,0.0,0.67,2,80,ok
+Ag-107,1,1e-05,6500.0,1,2,MLBW,0,0,0.5,0.66,2,400,ok
+Ag-107,2,6500.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ag-108,1,1e-05,10.0,1,2,MLBW,1,0,1.0,0.0,1,4,ok
+Ag-109,1,1e-05,7009.5,1,2,MLBW,0,0,0.5,0.6625,2,449,ok
+Ag-109,2,7009.5,88915.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ag-110m,1,1e-05,125.0,1,2,MLBW,0,0,6.0,0.66,1,11,ok
+Ag-110m,2,125.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ag-111,1,1e-05,999.0,1,2,MLBW,0,0,0.5,0.66,2,83,ok
+Ag-111,2,999.0,60360.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ag-112,1,1e-05,10.0,1,2,MLBW,1,0,2.0,0.0,1,4,ok
+Ag-113,1,1e-05,100.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Ag-114,1,1e-05,100.0,1,2,MLBW,1,0,1.0,0.0,1,4,ok
+Ag-115,1,1e-05,100.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Ag-116,1,1e-05,100.0,1,2,MLBW,1,0,0.0,0.0,1,4,ok
+Ag-117,1,1e-05,100.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Ag-118m,1,1e-05,283.8099,1,2,MLBW,0,1,0.0,0.661105,2,16,ok
+Ag-118m,2,283.8099,45332.1,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cd-106,1,1e-05,6000.0,1,3,Reich-Moore,0,1,0.0,0.6,2,56,ok
+Cd-106,2,6000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cd-107,1,1e-05,100.0,1,2,MLBW,1,0,2.5,0.0,1,4,ok
+Cd-108,1,1e-05,6000.0,1,3,Reich-Moore,0,1,0.0,0.579,2,65,ok
+Cd-108,2,6000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cd-109,1,1e-05,608.8055,1,2,MLBW,0,1,2.5,0.643868,2,200,ok
+Cd-109,2,608.8055,58895.1,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cd-110,1,1e-05,7000.0,1,3,Reich-Moore,0,1,0.0,0.58,2,103,ok
+Cd-110,2,7000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cd-111,1,1e-05,2300.0,1,3,Reich-Moore,0,1,0.5,0.615,2,155,ok
+Cd-111,2,2300.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cd-112,1,1e-05,11500.0,1,3,Reich-Moore,0,1,0.0,0.66,2,118,ok
+Cd-112,2,11500.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cd-113,1,1e-05,5000.0,1,2,MLBW,0,0,0.5,0.63,2,261,ok
+Cd-113,2,5000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cd-114,1,1e-05,8000.0,1,3,Reich-Moore,0,1,0.0,0.69,2,85,ok
+Cd-114,2,8000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cd-115m,1,1e-05,1000.0,1,2,MLBW,0,0,5.5,0.62,2,25,ok
+Cd-115m,2,1000.0,40851.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cd-116,1,1e-05,9500.0,1,3,Reich-Moore,0,1,0.0,0.624,2,48,ok
+Cd-116,2,9500.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+In-113,1,1e-05,830.0,1,2,MLBW,0,0,4.5,0.61,1,73,ok
+In-113,2,830.0,300000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+In-114,1,1e-05,100.0,1,2,MLBW,1,0,1.0,0.0,1,4,ok
+In-115,1,1e-05,2000.0,1,2,MLBW,0,0,4.5,0.653,2,253,ok
+In-115,2,2000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-112,1,1e-05,1500.0,1,2,MLBW,0,0,0.0,0.62,2,15,ok
+Sn-112,2,1500.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-113,1,1e-05,510.0,1,2,MLBW,0,0,0.5,0.63,2,29,ok
+Sn-113,2,510.0,78090.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-114,1,1e-05,2000.0,1,2,MLBW,0,0,0.0,0.63,2,13,ok
+Sn-114,2,2000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-115,1,1e-05,900.0,1,2,MLBW,0,0,0.5,0.63,1,5,ok
+Sn-115,2,900.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-116,1,1e-05,30000.0,1,2,MLBW,0,0,0.0,0.62,2,213,ok
+Sn-116,2,30000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-117,1,1e-05,2300.0,1,2,MLBW,0,0,0.5,0.62,2,77,ok
+Sn-117,2,2300.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-118,1,1e-05,2000.0,1,2,MLBW,0,0,0.0,0.6,2,13,ok
+Sn-118,2,2000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-119,1,1e-05,1300.0,1,2,MLBW,0,0,0.5,0.6,2,17,ok
+Sn-119,2,1300.0,200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-120,1,1e-05,50000.0,1,2,MLBW,0,0,0.0,0.62,2,260,ok
+Sn-120,2,50000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-121m,1,1e-05,280.6693,1,2,MLBW,0,1,5.5,0.666655,2,39,ok
+Sn-121m,2,280.6693,6246.9,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-122,1,1e-05,300000.0,1,2,MLBW,0,0,0.0,0.601,2,354,ok
+Sn-123,1,22.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-124,1,1e-05,315000.0,1,2,MLBW,0,0,0.0,0.6,2,189,ok
+Sn-125,1,1e-05,990.0,1,2,MLBW,0,0,5.5,0.6,2,9,ok
+Sn-125,2,990.0,27720.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sn-126,1,2000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sb-121,1,1e-05,5400.0,1,2,MLBW,0,0,2.5,0.63,2,213,ok
+Sb-121,2,5400.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sb-122,1,1e-05,100.0,1,2,MLBW,1,0,2.0,0.0,1,4,ok
+Sb-123,1,1e-05,5400.0,1,2,MLBW,0,0,3.5,0.59,2,205,ok
+Sb-123,2,5400.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sb-124,1,2.54,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sb-125,1,14.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sb-126,1,1e-05,999.0,1,2,MLBW,0,0,8.0,0.59,2,100,ok
+Sb-126,2,999.0,17840.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Te-120,1,68.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Te-121,1,1e-05,100.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Te-121m,1,1e-05,1000.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Te-122,1,1e-05,11000.0,1,2,MLBW,0,0,0.0,0.59,2,396,ok
+Te-122,2,11000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Te-123,1,1e-05,2000.0,1,2,MLBW,0,0,0.5,0.59,1,43,ok
+Te-123,2,2000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Te-124,1,1e-05,15000.0,1,2,MLBW,0,0,0.0,0.58,2,187,ok
+Te-124,2,15000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Te-125,1,1e-05,7750.0,1,2,MLBW,0,0,0.5,0.56,2,294,ok
+Te-125,2,7750.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Te-126,1,1e-05,13600.0,1,2,MLBW,0,0,0.0,0.57,2,58,ok
+Te-126,2,13600.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Te-127m,1,5.3,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Te-128,1,1e-05,22500.0,1,2,MLBW,0,0,0.0,0.55,2,39,ok
+Te-128,2,22500.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Te-129m,1,7.2,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Te-130,1,1e-05,31000.0,1,2,MLBW,0,0,0.0,0.54,2,23,ok
+Te-130,2,31000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Te-131,1,1e-05,1000.0,1,2,MLBW,1,0,1.5,0.0,1,4,ok
+Te-131m,1,1e-05,1000.0,1,2,MLBW,1,0,1.5,0.0,1,4,ok
+Te-132,1,1e-05,27800.0,1,2,MLBW,0,0,0.0,0.55,2,27,ok
+Te-132,2,27800.0,981270.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+I-127,1,1e-05,4050.0,1,2,MLBW,0,0,2.5,0.6,2,340,ok
+I-127,2,4050.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+I-128,1,1e-05,100.0,1,2,MLBW,1,0,1.0,0.0,1,4,ok
+I-129,1,1e-05,3400.0,1,2,MLBW,0,0,3.5,0.7013906,2,125,ok
+I-129,2,3400.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+I-130,1,1e-05,560.0,1,2,MLBW,0,0,5.0,0.52,2,64,ok
+I-130,2,560.0,40260.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+I-131,1,30.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+I-132,1,1e-05,100.0,1,2,MLBW,1,0,4.0,0.0,1,4,ok
+I-132m,1,1e-05,1000.0,1,2,MLBW,1,0,4.0,0.0,1,4,ok
+I-133,1,1e-05,1000.0,1,2,MLBW,1,0,3.5,0.0,1,4,ok
+I-134,1,1e-05,1000.0,1,2,MLBW,1,0,4.0,0.0,1,4,ok
+I-135,1,1e-05,14039.0,0,0,scattering radius only,0,0,3.5,0.6188,0,0,ok
+Xe-123,1,1e-05,1000.0,0,0,scattering radius only,0,0,0.5,0.691546,0,0,ok
+Xe-124,1,1e-05,290.0,1,2,MLBW,0,0,0.0,0.594,1,4,ok
+Xe-124,2,290.0,300000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Xe-125,1,1e-05,10.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Xe-126,1,1e-05,2334.5,1,2,MLBW,0,0,0.0,0.58,1,5,ok
+Xe-126,2,2334.5,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Xe-127,1,1e-05,100.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Xe-128,1,1e-05,3500.0,1,2,MLBW,0,0,0.0,0.6996195,1,15,ok
+Xe-128,2,3500.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Xe-129,1,1e-05,4100.0,1,2,MLBW,0,0,0.5,0.5,1,70,ok
+Xe-129,2,4100.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Xe-130,1,1e-05,4000.0,1,2,MLBW,0,0,0.0,0.7028322,1,19,ok
+Xe-131,1,1e-05,3945.2,1,2,MLBW,0,0,1.5,0.54,2,48,ok
+Xe-131,2,3945.2,80803.3,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Xe-132,1,1e-05,4000.0,1,2,MLBW,0,0,0.0,0.54,1,7,ok
+Xe-132,2,4000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Xe-133,1,80.5,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Xe-134,1,1e-05,10000.0,1,2,MLBW,0,0,0.0,0.58,2,6,ok
+Xe-134,2,10000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Xe-135,1,1e-05,190.0,1,2,MLBW,0,0,1.5,0.531,1,1,ok
+Xe-135,2,190.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Xe-136,1,1e-05,490000.0,1,2,MLBW,0,0,0.0,0.7122766,2,37,ok
+Cs-133,1,1e-05,4000.0,1,2,MLBW,0,0,3.5,0.53,2,216,ok
+Cs-133,2,4000.0,81607.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cs-134,1,1e-05,270.0,1,2,MLBW,0,0,4.0,0.53,1,9,ok
+Cs-134,2,270.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cs-135,1,1e-05,220.0,1,2,MLBW,0,0,3.5,0.710878,1,7,ok
+Cs-135,2,220.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cs-136,1,29.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cs-137,1,1700.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ba-130,1,1e-05,2800.0,1,2,MLBW,0,0,0.0,0.53,1,41,ok
+Ba-130,2,2800.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ba-131,1,1e-05,100.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Ba-132,1,1e-05,130.0,1,2,MLBW,0,0,0.0,0.5308,1,3,ok
+Ba-132,2,130.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ba-133,1,1e-05,306.0,1,2,MLBW,0,0,0.5,0.53,1,6,ok
+Ba-133,2,306.0,12415.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ba-134,1,1e-05,10575.0,1,2,MLBW,0,0,0.0,0.514,2,87,ok
+Ba-134,2,10575.0,200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ba-135,1,1e-05,4700.0,1,2,MLBW,0,0,1.5,0.53,2,111,ok
+Ba-135,2,4700.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ba-136,1,1e-05,35000.0,1,2,MLBW,0,0,0.0,0.53,2,104,ok
+Ba-136,2,35000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ba-137,1,1e-05,11885.0,1,2,MLBW,0,0,1.5,0.515,2,113,ok
+Ba-137,2,11885.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ba-138,1,1e-05,140000.0,1,2,MLBW,0,0,0.0,0.53,2,34,ok
+Ba-139,1,1e-05,1000.0,1,2,MLBW,1,0,3.5,0.0,1,4,ok
+Ba-140,1,1e-05,23000.0,1,2,MLBW,0,0,0.0,0.6233,1,8,ok
+Ba-140,2,23000.0,100000.0,2,1,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+La-138,1,1e-05,330.0,1,2,MLBW,0,0,5.0,0.53,1,11,ok
+La-138,2,330.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+La-139,1,1e-05,20000.0,1,2,MLBW,0,0,3.5,0.49,2,150,ok
+La-139,2,20000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+La-140,1,1e-05,999.0,1,2,MLBW,0,0,3.0,0.5,1,15,ok
+La-140,2,999.0,30178.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ce-136,1,1e-05,880.0,1,2,MLBW,0,0,0.0,0.521,1,10,ok
+Ce-136,2,880.0,556260.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ce-137,1,1e-05,50.0,1,2,MLBW,1,0,1.5,0.0,1,4,ok
+Ce-137m,1,1e-05,1000.0,1,2,MLBW,1,0,1.5,0.0,1,4,ok
+Ce-138,1,1e-05,999.0,1,2,MLBW,0,0,0.0,0.49,1,9,ok
+Ce-138,2,999.0,719446.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ce-139,1,1e-05,301.0,1,2,MLBW,0,0,1.5,0.49,1,11,ok
+Ce-139,2,301.0,256930.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ce-140,1,1e-05,200000.0,1,3,Reich-Moore,0,1,0.0,0.6064896,2,213,ok
+Ce-141,1,1e-05,350.0,1,2,MLBW,0,0,3.5,0.55,1,7,ok
+Ce-141,2,350.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ce-142,1,1e-05,26000.0,1,3,Reich-Moore,0,1,0.0,0.5396451,2,243,ok
+Ce-142,2,26000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ce-143,1,1e-05,460.0,1,2,MLBW,0,0,1.5,0.82,1,12,ok
+Ce-143,2,460.0,19030.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ce-144,1,50.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pr-141,1,1e-05,10060.0,1,2,MLBW,0,0,2.5,0.49,2,190,ok
+Pr-141,2,10060.0,146470.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pr-142,1,1e-05,999.0,1,2,MLBW,0,0,2.0,0.56,1,24,ok
+Pr-142,2,999.0,3685.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pr-143,1,1e-05,375.0,1,2,MLBW,0,0,3.5,0.5,1,6,ok
+Pr-143,2,375.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Nd-142,1,1e-05,22520.0,1,2,MLBW,0,0,0.0,0.56,2,72,ok
+Nd-142,2,22520.0,200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Nd-143,1,1e-05,5503.0,1,2,MLBW,0,0,3.5,0.56,2,150,ok
+Nd-143,2,5503.0,225000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Nd-144,1,1e-05,9975.0,1,2,MLBW,0,0,0.0,0.64,2,57,ok
+Nd-144,2,9975.0,250000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Nd-145,1,1e-05,3180.0,1,2,MLBW,0,0,3.5,0.56,1,156,ok
+Nd-145,2,3180.0,67688.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Nd-146,1,1e-05,7600.0,1,2,MLBW,0,0,0.0,0.72,2,57,ok
+Nd-146,2,7600.0,456970.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Nd-147,1,1e-05,180.0,1,2,MLBW,0,0,2.5,0.83,1,12,ok
+Nd-147,2,180.0,50300.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Nd-148,1,1e-05,8150.0,1,2,MLBW,0,0,0.0,0.7,2,115,ok
+Nd-148,2,8150.0,300000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Nd-149,1,1e-05,50.0,1,2,MLBW,1,0,2.5,0.0,1,4,ok
+Nd-150,1,1e-05,13850.0,1,2,MLBW,0,0,0.0,0.7,2,78,ok
+Nd-150,2,13850.0,130970.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pm-143,1,1e-05,112.0366,1,2,MLBW,0,1,2.5,0.704791,2,37,ok
+Pm-143,2,112.0366,269319.6,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pm-144,1,1e-05,435.6746,1,2,MLBW,0,1,5.0,0.706429,2,200,ok
+Pm-144,2,435.6746,60119.73,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pm-145,1,1e-05,1031.251,1,2,MLBW,0,1,2.5,0.708059,2,200,ok
+Pm-145,2,1031.251,60637.5,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pm-146,1,1e-05,155.3654,1,2,MLBW,0,1,3.0,0.709681,2,200,ok
+Pm-146,2,155.3654,17057.7,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pm-147,1,1e-05,102.0,1,2,MLBW,0,0,3.5,0.82,1,44,ok
+Pm-147,2,102.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pm-148,1,1.1,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pm-148m,1,1e-05,1.0,1,2,MLBW,0,0,6.0,0.63809,1,1,ok
+Pm-149,1,2.6,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pm-150,1,1e-05,10.0,1,2,MLBW,1,0,1.0,0.0,1,4,ok
+Pm-151,1,1e-05,156.0,1,2,MLBW,0,0,2.5,0.73,1,38,ok
+Pm-151,2,156.0,85680.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sm-144,1,1e-05,11925.0,1,2,MLBW,0,0,0.0,0.538,2,75,ok
+Sm-144,2,11925.0,536000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sm-145,1,1e-05,746.5446,1,2,MLBW,0,1,3.5,0.708059,2,146,ok
+Sm-145,2,746.5446,884850.1,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sm-146,1,1e-05,1000.0,1,2,MLBW,1,0,0.0,0.0,1,4,ok
+Sm-147,1,1e-05,1988.0,1,2,MLBW,0,0,3.5,0.83,1,212,ok
+Sm-147,2,1988.0,122052.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sm-148,1,1e-05,914.0,1,2,MLBW,0,0,0.0,0.83,1,11,ok
+Sm-148,2,914.0,427000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sm-149,1,1e-05,519.7,1,2,MLBW,0,0,3.5,0.83,1,159,ok
+Sm-149,2,519.7,22662.47,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sm-150,1,1e-05,1570.0,1,2,MLBW,0,0,0.0,0.8,1,23,ok
+Sm-150,2,1570.0,336106.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sm-151,1,1e-05,296.0,1,2,MLBW,0,0,2.5,0.83,1,121,ok
+Sm-151,2,296.0,66260.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sm-152,1,1e-05,5150.0,1,2,MLBW,0,0,0.0,0.83,2,92,ok
+Sm-152,2,5150.0,122589.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sm-153,1,1e-05,25.0,1,2,MLBW,0,0,2.5,0.78,1,12,ok
+Sm-153,2,25.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Sm-154,1,1e-05,5200.0,1,2,MLBW,0,0,0.0,0.8,1,36,ok
+Sm-154,2,5200.0,82517.2,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Eu-151,1,1e-05,100.0,1,2,MLBW,0,0,2.5,0.79,1,92,ok
+Eu-151,2,100.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Eu-152,1,1e-05,62.0,1,2,MLBW,0,0,3.0,0.88,1,84,ok
+Eu-152,2,62.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Eu-153,1,1e-05,98.0,1,2,MLBW,0,0,2.5,0.82,1,72,ok
+Eu-153,2,98.0,83910.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Eu-154,1,1e-05,27.5,1,2,MLBW,0,0,3.0,0.8,1,20,ok
+Eu-154,2,27.5,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Eu-155,1,1e-05,29.7,1,2,MLBW,0,0,2.5,0.863,1,8,ok
+Eu-155,2,29.7,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Eu-156,1,1.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Eu-157,1,1e-05,67.2,1,2,MLBW,0,0,2.5,0.75,1,22,ok
+Eu-157,2,67.2,77200.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Gd-152,1,1e-05,2658.0,1,3,Reich-Moore,0,1,0.0,0.8,1,130,ok
+Gd-152,2,2658.0,346000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Gd-153,1,1e-05,132.0,1,3,Reich-Moore,0,1,1.5,0.85,1,10,ok
+Gd-153,2,132.0,41000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Gd-154,1,1e-05,2760.0,1,3,Reich-Moore,0,1,0.0,0.74,1,164,ok
+Gd-154,2,2760.0,123000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Gd-155,1,1e-05,183.3,1,3,Reich-Moore,0,1,1.5,0.79,1,92,ok
+Gd-155,2,183.3,60400.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Gd-156,1,1e-05,2227.0,1,3,Reich-Moore,0,1,0.0,0.79,2,88,ok
+Gd-156,2,2227.0,90000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Gd-157,1,1e-05,306.6,1,3,Reich-Moore,0,1,1.5,0.79,1,60,ok
+Gd-157,2,306.6,54881.1,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Gd-158,1,1e-05,9980.0,1,3,Reich-Moore,0,1,0.0,0.78,2,96,ok
+Gd-158,2,9980.0,80000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Gd-159,1,1e-05,100.0,1,2,MLBW,1,0,1.5,0.0,1,4,ok
+Gd-160,1,1e-05,9700.0,1,3,Reich-Moore,0,1,0.0,0.7476338,2,58,ok
+Gd-160,2,9700.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Tb-158,1,1e-05,213.2391,1,2,MLBW,0,1,3.0,0.728596,2,200,ok
+Tb-158,2,213.2391,54489.6,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Tb-159,1,1e-05,1200.0,1,2,MLBW,0,0,1.5,0.764,1,224,ok
+Tb-159,2,1200.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Tb-160,1,1e-05,9.0,1,2,MLBW,0,0,3.0,0.73,1,4,ok
+Tb-160,2,9.0,63998.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Tb-161,1,1e-05,532.1435,1,2,MLBW,0,1,1.5,0.733174,2,200,ok
+Tb-161,2,532.1435,55726.11,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Dy-154,1,2.75,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Dy-155,1,1e-05,10.0,1,2,MLBW,1,0,1.5,0.0,1,4,ok
+Dy-156,1,1e-05,91.0,1,3,Reich-Moore,0,1,0.0,0.75,1,19,ok
+Dy-156,2,91.0,138721.6,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Dy-157,1,1e-05,1.0,1,2,MLBW,1,0,1.5,0.0,1,4,ok
+Dy-158,1,1e-05,86.2,1,3,Reich-Moore,0,1,0.0,0.74,1,4,ok
+Dy-158,2,86.2,99551.8,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Dy-159,1,0.3,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Dy-160,1,1e-05,2000.0,1,3,Reich-Moore,0,1,0.0,0.7456127,1,70,ok
+Dy-160,2,2000.0,87336.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Dy-161,1,1e-05,1000.0,1,3,Reich-Moore,0,1,2.5,0.7469997,1,285,ok
+Dy-161,2,1000.0,25812.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Dy-162,1,1e-05,5000.0,1,3,Reich-Moore,0,1,0.0,0.59,2,79,ok
+Dy-162,2,5000.0,81162.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Dy-163,1,1e-05,1000.0,1,3,Reich-Moore,0,1,2.5,0.749754,1,137,ok
+Dy-163,2,1000.0,73895.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Dy-164,1,1e-05,7000.0,1,3,Reich-Moore,0,1,0.0,0.7511213,2,70,ok
+Dy-164,2,7000.0,73844.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ho-165,1,1e-05,1250.0,1,2,MLBW,0,0,3.5,0.77,1,250,ok
+Ho-166m,1,1e-05,65.0,1,2,MLBW,0,0,7.0,0.76,1,3,ok
+Ho-166m,2,65.0,132550.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Er-162,1,1e-05,250.0,1,2,MLBW,0,0,0.0,0.81,1,18,ok
+Er-163,1,1e-05,10.0,1,2,MLBW,1,0,2.5,0.0,1,4,ok
+Er-164,1,1e-05,800.0,1,2,MLBW,0,0,0.0,0.81,1,19,ok
+Er-165,1,1e-05,10.0,1,2,MLBW,1,0,2.5,0.0,1,4,ok
+Er-166,1,1e-05,5000.0,1,2,MLBW,0,0,0.0,0.81,2,174,ok
+Er-166,2,5000.0,200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Er-167,1,1e-05,1750.0,1,2,MLBW,0,0,3.5,0.79,1,270,ok
+Er-167,2,1750.0,10000.0,2,1,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Er-168,1,1e-05,9960.0,1,2,MLBW,0,0,0.0,0.78,2,130,ok
+Er-168,2,9960.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Er-169,1,1e-05,206.2803,1,2,MLBW,0,1,0.5,0.745109,2,27,ok
+Er-169,2,206.2803,63904.5,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Er-170,1,1e-05,5000.0,1,2,MLBW,0,0,0.0,0.82,2,126,ok
+Er-170,2,5000.0,79147.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Tm-168,1,1e-05,3.2,1,2,MLBW,1,0,3.0,0.0,1,4,ok
+Tm-169,1,1e-05,1945.0,1,2,MLBW,0,0,0.5,0.77,1,194,ok
+Tm-169,2,1945.0,8460.21,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Tm-170,1,1e-05,89.6,1,2,MLBW,0,0,1.0,0.7592195,1,14,ok
+Tm-170,2,89.6,38712.96,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Tm-171,1,1e-05,1226.228,1,2,MLBW,0,1,0.5,0.748034,2,200,ok
+Tm-171,2,1226.228,4985.64,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Yb-168,1,1e-05,190.0,1,2,MLBW,0,0,0.0,0.73,1,5,ok
+Yb-168,2,190.0,250000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Yb-169,1,1e-05,46.0,1,2,MLBW,0,0,3.5,0.77,1,22,ok
+Yb-170,1,1e-05,1400.0,1,2,MLBW,0,0,0.0,0.73,1,24,ok
+Yb-170,2,1400.0,250000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Yb-171,1,1e-05,1700.0,1,2,MLBW,0,0,0.5,0.79,1,169,ok
+Yb-171,2,1700.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Yb-172,1,1e-05,3500.0,1,2,MLBW,0,0,0.0,0.79,2,101,ok
+Yb-172,2,3500.0,250000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Yb-173,1,1e-05,1800.0,1,2,MLBW,0,0,2.5,0.79,1,167,ok
+Yb-173,2,1800.0,180000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Yb-174,1,1e-05,3000.0,1,2,MLBW,0,0,0.0,0.79,2,79,ok
+Yb-174,2,3000.0,250000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Yb-175,1,1e-05,1392.909,1,2,MLBW,0,1,3.5,0.753816,2,200,ok
+Yb-175,2,1392.909,103480.7,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Yb-176,1,1e-05,5000.0,1,2,MLBW,0,0,0.0,0.75,2,69,ok
+Yb-176,2,5000.0,250000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Lu-175,1,1e-05,411.0,1,2,MLBW,0,0,3.5,0.77,1,115,ok
+Lu-175,2,411.0,10000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Lu-176,1,1e-05,102.0,1,2,MLBW,0,0,7.0,0.76,1,59,ok
+Lu-176,2,102.0,10000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Hf-174,1,1e-05,220.0,1,2,MLBW,0,0,0.0,0.75,1,11,ok
+Hf-174,2,220.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Hf-175,1,1e-05,10.0,1,2,MLBW,1,0,2.5,0.0,1,4,ok
+Hf-176,1,1e-05,700.0,1,2,MLBW,0,0,0.0,0.76,1,24,ok
+Hf-176,2,700.0,150000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Hf-177,1,1e-05,250.0,1,2,MLBW,0,0,3.5,0.7,1,180,ok
+Hf-177,2,250.0,50000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Hf-178,1,1e-05,1500.0,1,2,MLBW,0,0,0.0,0.75,1,25,ok
+Hf-178,2,1500.0,220000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Hf-179,1,1e-05,250.0,1,2,MLBW,0,0,4.5,0.78,1,105,ok
+Hf-179,2,250.0,50000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Hf-180,1,1e-05,2500.0,1,2,MLBW,0,0,0.0,0.83338,1,150,ok
+Hf-180,2,2500.0,500000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Hf-181,1,16.0,160000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Hf-182,1,65.0,650000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ta-180,1,1e-05,0.0001,0,0,scattering radius only,0,0,1.0,0.86862,0,0,ok
+Ta-180m,1,1e-05,103.0,1,2,MLBW,0,0,9.0,0.760921,1,61,ok
+Ta-180m,2,103.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ta-181,1,1e-05,2554.0,1,3,Reich-Moore,0,1,3.5,0.786,1,565,ok
+Ta-181,2,2554.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ta-182,1,1e-05,35.0,1,2,MLBW,0,0,3.0,0.81271,1,10,ok
+Ta-182,2,35.0,10000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+W-180,1,1e-05,100.0,1,2,MLBW,0,0,0.0,0.82,1,6,ok
+W-181,1,1e-05,155.2451,1,2,MLBW,0,1,4.5,0.762326,2,200,ok
+W-181,2,155.2451,112266.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+W-182,1,1e-05,10000.0,1,7,R-matrix limited,0,1,,,0,0,LRF=7 (R-matrix limited) not parsed
+W-183,1,1e-05,5000.0,1,7,R-matrix limited,0,1,,,0,0,LRF=7 (R-matrix limited) not parsed
+W-184,1,1e-05,10000.0,1,7,R-matrix limited,0,1,,,0,0,LRF=7 (R-matrix limited) not parsed
+W-185,1,1e-05,70.0,1,2,MLBW,0,0,1.5,0.852,1,8,ok
+W-186,1,1e-05,10000.0,1,7,R-matrix limited,0,1,,,0,0,LRF=7 (R-matrix limited) not parsed
+Re-185,1,1e-05,2000.0,1,2,MLBW,0,0,2.5,0.825,1,478,ok
+Re-185,2,2000.0,35000.0,2,2,unresolved,0,1,,,0,0,unresolved range: parameters not parsed
+Re-186m,1,1e-05,130.1283,1,2,MLBW,0,1,3.0,0.769275,2,200,ok
+Re-186m,2,130.1283,58419.9,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Re-187,1,1e-05,2000.0,1,2,MLBW,0,0,2.5,0.825,1,375,ok
+Re-187,2,2000.0,35000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Os-184,1,10.0,200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Os-185,1,1e-05,418.4693,1,2,MLBW,0,1,0.5,0.767895,2,200,ok
+Os-185,2,418.4693,37075.5,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Os-186,1,1e-05,3400.0,1,2,MLBW,0,0,0.0,0.89,1,120,ok
+Os-186,2,3400.0,200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Os-187,1,1e-05,1000.0,1,2,MLBW,0,0,0.5,0.89,1,176,ok
+Os-187,2,1000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Os-188,1,1e-05,5000.0,1,2,MLBW,0,0,0.0,0.89,1,102,ok
+Os-188,2,5000.0,200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Os-189,1,1e-05,76.3,1,2,MLBW,0,0,1.5,0.89,1,22,ok
+Os-189,2,76.3,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Os-190,1,1e-05,800.0,1,2,MLBW,0,0,0.0,0.89,1,12,ok
+Os-190,2,800.0,200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Os-191,1,1e-05,547.0883,1,2,MLBW,0,1,4.5,0.7761,2,200,ok
+Os-191,2,547.0883,73638.18,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Os-192,1,1e-05,240.0,1,2,MLBW,0,0,0.0,0.89,1,3,ok
+Os-192,2,240.0,200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ir-191,1,1e-05,153.0,1,2,MLBW,0,0,1.5,0.97,1,46,ok
+Ir-192,1,1e-05,54.36799,1,2,MLBW,0,1,4.0,0.777451,2,88,ok
+Ir-192,2,54.36799,12854.16,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ir-193,1,1e-05,310.0,1,2,MLBW,0,0,1.5,0.99,1,40,ok
+Ir-193,2,310.0,73420.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ir-194m,1,1e-05,1621.708,1,2,MLBW,0,1,4.0,0.780139,2,200,ok
+Ir-194m,2,1621.708,42687.81,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pt-190,1,1e-05,1076.04,1,2,MLBW,0,1,0.0,0.774745,2,66,ok
+Pt-190,2,1076.04,292842.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pt-191,1,1e-05,876.9125,1,2,MLBW,0,1,1.5,0.7761,2,200,ok
+Pt-191,2,876.9125,9451.53,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pt-192,1,1e-05,34793.56,1,2,MLBW,0,1,0.0,0.94,2,407,ok
+Pt-192,2,34793.56,313341.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pt-193,1,1e-05,955.0269,1,2,MLBW,0,1,0.5,0.778797,2,200,ok
+Pt-193,2,955.0269,1625.58,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pt-194,1,1e-05,9718.586,1,2,MLBW,0,1,0.0,1.05,2,66,ok
+Pt-194,2,9718.586,325179.4,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pt-195,1,1e-05,5884.233,1,2,MLBW,0,1,0.5,0.92,2,372,ok
+Pt-195,2,5884.233,97893.18,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pt-196,1,1e-05,20798.08,1,2,MLBW,0,1,0.0,0.97,2,65,ok
+Pt-196,2,20798.08,352127.2,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pt-197,1,1e-05,831.1606,1,2,MLBW,0,1,0.5,0.784135,2,28,ok
+Pt-197,2,831.1606,52557.12,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pt-198,1,1e-05,30686.59,1,2,MLBW,0,1,0.0,0.94,2,126,ok
+Pt-198,2,30686.59,403147.8,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Au-197,1,1e-05,2000.0,1,3,Reich-Moore,0,1,1.5,0.0,1,280,ok
+Au-197,2,2000.0,100000.0,2,2,unresolved,1,0,,,0,0,unresolved range: parameters not parsed
+Hg-196,1,1e-05,102.85,1,2,MLBW,0,0,0.0,0.95,1,2,ok
+Hg-197,1,1e-05,100.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Hg-197m,1,1e-05,1000.0,1,2,MLBW,1,0,0.5,0.0,1,4,ok
+Hg-198,1,1e-05,459.14,1,2,MLBW,0,0,0.0,1.07,1,5,ok
+Hg-199,1,1e-05,968.0,1,2,MLBW,0,0,0.5,1.03,1,10,ok
+Hg-200,1,1e-05,8580.0,1,2,MLBW,0,0,0.0,1.07,1,5,ok
+Hg-201,1,1e-05,753.5,1,2,MLBW,0,0,1.5,1.07,1,8,ok
+Hg-202,1,1e-05,4515.5,1,2,MLBW,0,0,0.0,0.95,1,3,ok
+Hg-203,1,1e-05,4215.606,1,2,MLBW,0,1,2.5,0.792009,2,39,ok
+Hg-203,2,4215.606,7415.1,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Hg-204,1,1e-05,102.85,0,0,scattering radius only,0,0,0.0,0.95,0,0,ok
+Tl-203,1,1e-05,18870.0,1,2,MLBW,0,0,0.5,0.93,2,86,ok
+Tl-203,2,18870.0,279196.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Tl-204,1,1e-05,11483.41,1,2,MLBW,0,1,2.0,0.793306,2,71,ok
+Tl-204,2,11483.41,138570.3,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Tl-205,1,1e-05,83665.0,1,2,MLBW,0,0,0.5,0.924,2,116,ok
+Tl-205,2,83665.0,203679.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pb-204,1,1e-05,50000.0,1,2,MLBW,0,0,0.0,0.85,2,80,ok
+Pb-205,1,1e-05,2305.71,1,2,MLBW,0,1,2.5,0.794599,2,29,ok
+Pb-205,2,2305.71,7339.465,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pb-206,1,1e-05,900000.0,1,3,Reich-Moore,0,1,0.0,0.97,4,459,ok
+Pb-207,1,1e-05,680000.0,1,3,Reich-Moore,0,1,0.5,0.95,4,227,ok
+Pb-208,1,1e-05,1500000.0,1,3,Reich-Moore,0,1,0.0,0.975,4,154,ok
+Bi-209,1,1e-05,100000.0,1,2,MLBW,0,0,4.5,0.96792,2,102,ok
+Bi-210m,1,1e-05,13642.46,1,2,MLBW,0,1,0.0,0.801,2,19,ok
+Bi-210m,2,13642.46,46073.61,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Po-208,1,1e-05,5709.901,1,2,MLBW,0,1,0.0,0.798452,2,22,ok
+Po-208,2,5709.901,679660.7,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Po-209,1,1e-05,8011.975,1,2,MLBW,0,1,0.5,0.799728,2,28,ok
+Po-209,2,8011.975,539500.5,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Po-210,1,1e-05,285117.8,1,2,MLBW,0,1,0.0,0.801,2,16,ok
+Po-210,2,285117.8,1169586.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Ra-223,1,1e-05,4.0,0,0,scattering radius only,0,0,0.5,0.993,0,0,ok
+Ra-224,1,1e-05,45.0,0,0,scattering radius only,0,0,0.0,0.997,0,0,ok
+Ra-225,1,1e-05,2.5,0,0,scattering radius only,0,0,1.5,0.993,0,0,ok
+Ra-226,1,1e-05,1000.0,1,2,MLBW,0,0,0.0,0.96,1,33,ok
+Ac-225,1,1e-05,0.45,0,0,scattering radius only,0,0,1.5,1.0,0,0,ok
+Ac-226,1,1e-05,0.3,0,0,scattering radius only,0,0,1.0,0.9998,0,0,ok
+Ac-227,1,1e-05,0.6,0,0,scattering radius only,0,0,1.5,0.9962,0,0,ok
+Th-227,1,1e-05,0.65,0,0,scattering radius only,0,0,0.5,0.996,0,0,ok
+Th-228,1,1e-05,13.0,1,2,MLBW,0,0,0.0,1.0925,1,3,ok
+Th-228,2,13.0,70000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Th-229,1,1e-05,8.0,1,2,MLBW,0,0,2.5,1.0,1,17,ok
+Th-229,2,8.0,20000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Th-230,1,1e-05,500.0,1,2,MLBW,0,0,0.0,1.0925,1,29,ok
+Th-230,2,500.0,70000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Th-231,1,1e-05,0.33,0,0,scattering radius only,0,0,2.5,0.9779,0,0,ok
+Th-232,1,1e-05,4000.0,1,3,Reich-Moore,0,1,0.0,0.9686,2,927,ok
+Th-232,2,4000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Th-233,1,1e-05,1.9,0,0,scattering radius only,0,0,0.5,0.9765,0,0,ok
+Th-234,1,1e-05,20.0,0,0,scattering radius only,0,0,0.0,0.97302,0,0,ok
+Pa-229,1,1e-05,0.15,0,0,scattering radius only,0,0,2.5,0.9691,0,0,ok
+Pa-230,1,1e-05,0.1,0,0,scattering radius only,0,0,2.0,0.9755,0,0,ok
+Pa-231,1,1e-05,117.0,1,3,Reich-Moore,0,1,1.5,1.04,1,136,ok
+Pa-231,2,117.0,78024.2,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pa-232,1,1e-05,21.0,1,2,MLBW,0,0,2.0,0.989,1,34,ok
+Pa-232,2,21.0,10000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pa-233,1,1e-05,106.6,1,3,Reich-Moore,0,1,1.5,1.08,1,93,ok
+Pa-233,2,106.6,70905.6,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+U-230,1,1e-05,2.5,0,0,scattering radius only,0,0,0.0,0.9707,0,0,ok
+U-231,1,1e-05,0.15,0,0,scattering radius only,0,0,2.5,0.9664,0,0,ok
+U-232,1,1e-05,200.0,1,2,MLBW,0,0,0.0,0.98,1,43,ok
+U-232,2,200.0,40000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+U-233,1,1e-05,2500.0,1,3,Reich-Moore,0,1,2.5,0.962,1,6122,ok
+U-233,2,2500.0,30000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+U-234,1,1e-05,1500.0,1,2,MLBW,0,0,0.0,0.893,1,119,ok
+U-234,2,1500.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+U-235,1,1e-05,2250.0,1,3,Reich-Moore,0,1,3.5,0.893,1,3194,ok
+U-235,2,2250.0,25000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+U-236,1,1e-05,1500.0,1,2,MLBW,0,0,0.0,0.9354,2,117,ok
+U-236,2,1500.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+U-237,1,1e-05,200.0,1,2,MLBW,0,0,0.5,0.938,1,48,ok
+U-237,2,200.0,10000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+U-238,1,1e-05,20000.0,1,3,Reich-Moore,0,0,0.0,0.0,2,3345,ok
+U-238,2,20000.0,150000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+U-239,1,1e-05,102.5,1,2,MLBW,0,0,2.5,0.9795,1,86,ok
+U-239,2,102.5,10000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+U-240,1,1e-05,986.0,1,2,MLBW,0,0,0.0,0.9225,1,68,ok
+U-240,2,986.0,10000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+U-241,1,1e-05,102.5,1,2,MLBW,0,0,0.5,0.914092,1,27,ok
+U-241,2,102.5,10000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Np-234,1,1e-05,0.5,0,0,scattering radius only,0,0,0.0,0.9539,0,0,ok
+Np-235,1,1e-05,0.2,0,0,scattering radius only,0,0,2.5,0.9484,0,0,ok
+Np-236,1,1e-05,21.5,1,2,MLBW,0,1,6.0,0.95,1,32,ok
+Np-236,2,21.5,10000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Np-236m,1,1e-05,21.5,1,2,MLBW,0,1,1.0,0.95,1,32,ok
+Np-237,1,1e-05,500.0,1,2,MLBW,0,0,2.5,1.05,1,760,ok
+Np-237,2,500.0,35000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Np-238,1,1e-05,6.65,1,2,MLBW,0,1,2.0,0.94,1,17,ok
+Np-238,2,6.65,10000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Np-239,1,1e-05,0.4,0,0,scattering radius only,0,0,2.5,0.9332,0,0,ok
+Pu-236,1,1e-05,10.0,1,2,MLBW,0,0,0.0,0.946,1,4,ok
+Pu-236,2,10.0,40000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pu-237,1,1e-05,0.3,0,0,scattering radius only,0,0,3.5,0.9397,0,0,ok
+Pu-238,1,1e-05,500.0,1,2,MLBW,0,0,0.0,1.15,1,52,ok
+Pu-238,2,500.0,60000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pu-239,1,1e-05,5000.0,1,7,R-matrix limited,0,1,,,0,0,LRF=7 (R-matrix limited) not parsed
+Pu-240,1,1e-05,5700.0,1,3,Reich-Moore,0,1,0.0,0.942,1,434,ok
+Pu-240,2,5700.0,40000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pu-241,1,1e-05,300.0,1,3,Reich-Moore,0,1,2.5,0.954,1,243,ok
+Pu-241,2,300.0,30000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pu-242,1,1e-05,923.0,1,2,MLBW,0,0,0.0,0.975,2,65,ok
+Pu-242,2,923.0,44725.6,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pu-243,1,1e-05,101.7,1,2,MLBW,0,0,3.5,0.900939,1,41,ok
+Pu-243,2,101.7,10000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pu-244,1,1e-05,290.0,1,2,MLBW,0,0,0.0,0.933,1,15,ok
+Pu-244,2,290.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Pu-245,1,1e-05,10.0,1,2,MLBW,1,0,4.5,0.0,1,4,ok
+Pu-246,1,1e-05,18.0,0,0,scattering radius only,0,0,0.0,0.932,0,0,ok
+Am-240,1,1e-05,0.2,0,0,scattering radius only,0,0,3.0,0.9497,0,0,ok
+Am-241,1,1e-05,150.0,1,2,MLBW,0,0,2.5,0.9157,1,194,ok
+Am-241,2,150.0,40000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Am-242,1,1e-05,100.0,1,2,MLBW,0,0,1.0,0.942,1,122,ok
+Am-242,2,100.0,44283.8,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Am-242m,1,1e-05,43.0,1,2,MLBW,0,0,5.0,0.916769,1,106,ok
+Am-242m,2,43.0,27283.2,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Am-243,1,1e-05,50.0,1,2,MLBW,0,0,2.5,0.94,1,220,ok
+Am-243,2,50.0,42375.1,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Am-244,1,0.0,0.0,0,0,scattering radius only,0,0,6.0,0.798866,0,0,ok
+Am-244m,1,0.0,0.0,0,0,scattering radius only,0,0,1.0,0.798866,0,0,ok
+Cm-240,1,1e-05,3.2,0,0,scattering radius only,0,0,0.0,0.929,0,0,ok
+Cm-241,1,1e-05,1.1,0,0,scattering radius only,0,0,0.5,0.9188,0,0,ok
+Cm-242,1,1e-05,275.0,1,2,MLBW,0,0,0.0,0.938,1,13,ok
+Cm-242,2,275.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cm-243,1,1e-05,100.0,1,2,MLBW,0,0,2.5,0.948,1,106,ok
+Cm-243,2,100.0,40000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cm-244,1,1e-05,1000.0,1,2,MLBW,0,0,0.0,1.12,1,68,ok
+Cm-244,2,1000.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cm-245,1,1e-05,100.0,1,2,MLBW,0,0,3.5,0.952,1,87,ok
+Cm-245,2,100.0,40000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cm-246,1,1e-05,400.0,1,2,MLBW,0,0,0.0,0.904,1,17,ok
+Cm-246,2,400.0,140000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cm-247,1,1e-05,60.0,1,2,MLBW,0,0,4.5,0.91418,1,44,ok
+Cm-247,2,60.0,40000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cm-248,1,1e-05,1500.0,1,2,MLBW,0,0,0.0,0.91,1,48,ok
+Cm-248,2,1500.0,200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cm-249,1,1e-05,3.1,0,0,scattering radius only,0,0,0.5,0.88876,0,0,ok
+Cm-250,1,1e-05,150.0,1,2,MLBW,0,0,0.0,0.921,1,7,ok
+Cm-250,2,150.0,200000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Bk-245,1,1e-05,0.3,0,0,scattering radius only,0,0,1.5,0.9049,0,0,ok
+Bk-246,1,1e-05,0.25,0,0,scattering radius only,0,0,2.0,0.9,0,0,ok
+Bk-247,1,1e-05,1.0,0,0,scattering radius only,0,0,1.5,0.8955,0,0,ok
+Bk-248,1,1e-05,0.15,0,0,scattering radius only,0,0,6.0,0.8964,0,0,ok
+Bk-249,1,1e-05,60.0,1,2,MLBW,0,0,3.5,0.773894,1,40,ok
+Bk-249,2,60.0,30000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Bk-250,1,1e-05,0.4,0,0,scattering radius only,0,0,2.0,0.8779,0,0,ok
+Cf-246,1,1e-05,4.0,0,0,scattering radius only,0,0,0.0,0.9164,0,0,ok
+Cf-247,1,1e-05,10.0,1,2,MLBW,1,0,3.5,0.0,1,4,ok
+Cf-248,1,1e-05,7.0,0,0,scattering radius only,0,0,0.0,0.92,0,0,ok
+Cf-249,1,1e-05,70.0,1,2,MLBW,0,0,4.5,0.773894,1,56,ok
+Cf-249,2,70.0,30000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cf-250,1,1e-05,10.0,1,2,MLBW,0,0,0.0,0.925,1,4,ok
+Cf-250,2,10.0,100000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cf-251,1,1e-05,5.0,1,2,MLBW,0,0,0.5,0.925,1,4,ok
+Cf-251,2,5.0,30000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cf-252,1,1e-05,1000.0,1,2,MLBW,0,0,0.0,0.923,1,37,ok
+Cf-252,2,1000.0,150000.0,2,2,unresolved,0,0,,,0,0,unresolved range: parameters not parsed
+Cf-253,1,1e-05,0.6,0,0,scattering radius only,0,0,3.5,0.9135,0,0,ok
+Cf-254,1,1e-05,13.0,0,0,scattering radius only,0,0,0.0,0.809655,0,0,ok
+Es-251,1,1e-05,0.7,0,0,scattering radius only,0,0,1.5,0.8893,0,0,ok
+Es-252,1,1e-05,0.15,0,0,scattering radius only,0,0,5.0,0.8893,0,0,ok
+Es-253,1,1e-05,1.0,1,2,MLBW,0,0,3.5,0.8893,1,1,ok
+Es-254,1,1e-05,0.5,0,0,scattering radius only,0,0,7.0,0.9,0,0,ok
+Es-254m,1,1e-05,0.3,0,0,scattering radius only,0,0,0.0,0.8628,0,0,ok
+Es-255,1,1e-05,0.25,0,0,scattering radius only,0,0,3.5,0.8594,0,0,ok
+Fm-255,1,1e-05,0.45,0,0,scattering radius only,0,0,3.5,0.862,0,0,ok
