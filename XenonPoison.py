@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 
 
 def B_func(N,N_max):
-    return N/N_max*0.01
+    return N/N_max*0.6
 
 
 def small_reactor_model(t, y, k, a1, a2, nubar, b1, b2, c, l, N_max):
@@ -13,7 +13,7 @@ def small_reactor_model(t, y, k, a1, a2, nubar, b1, b2, c, l, N_max):
 
     B = B_func(N,N_max)
 
-    dN = k*(nubar-1)*U*N - c*X*N - l*B*N
+    dN = k*(nubar-1)*U*N - c*X*N - l*B*N/0.6
     dU = -k*U*N
     dI = k*a1*U*N - b1*I
     dX = k*a2*U*N + b1*I - b2*X - c*X*N
@@ -57,37 +57,52 @@ N, U, I, X, Y, Z = sol.y
 B = B_func(N,N_max)
 
 # Graphiques
-fig1, ax1 = plt.subplots()
+th = t/3600   # temps en heures
 
-ax1.plot(t, I, label="I")
-ax1.plot(t, X, label="X")
-ax1.plot(t, Y, label="Y")
-ax1.plot(t, Z, label="Z")
-#plt.plot(t, B, label="B")
+fig, ((ax1, ax2), (ax3, ax4)) = plt.subplots(2, 2, figsize=(13, 8), sharex=True)
 
+# Haut gauche : nucléides
+ax1.plot(th, I, label="I")
+ax1.plot(th, X, label="X")
+#ax1.plot(th, Y, label="Y")
+#ax1.plot(th, Z, label="Z")
 ax1.set_title("Empoisonnement au Xénon")
-ax1.set_xlabel("Temps")
 ax1.set_ylabel("Nucléides")
 ax1.legend()
 ax1.grid()
 
-fig2, ax2 = plt.subplots()
-ax2.plot(t, U, label="U")
-ax2.legend()
+# Haut droite : uranium (axe gauche) et neutrons (axe droit)
+ax2.plot(th, U, color="tab:blue", label="U")
+ax2.set_ylabel("U", color="tab:blue")
+ax2.set_ylim(0, 1.05*U0)
+ax2.tick_params(axis="y", labelcolor="tab:blue")
+ax2b = ax2.twinx()
+ax2b.plot(th, N, color="tab:red", label="N")
+ax2b.set_ylabel("N", color="tab:red")
+ax2b.tick_params(axis="y", labelcolor="tab:red")
+ax2.set_title("Uranium et neutrons")
+h1, l1 = ax2.get_legend_handles_labels()
+h2, l2 = ax2b.get_legend_handles_labels()
+ax2.legend(h1 + h2, l1 + l2, loc="best")
 ax2.grid()
-fig3, ax3 = plt.subplots()
-ax3.plot(t, N, label="N")
+
+# Bas gauche : puissance
+P = k*U*N*0.2174*1.66053906892e-27*np.square(constants.c)
+ax3.plot(th, P, label="Puissance")
+ax3.set_title("Puissance")
+ax3.set_xlabel("Temps (h)")
+ax3.set_ylabel("Puissance (W)")
 ax3.legend()
 ax3.grid()
-fig4, ax4 = plt.subplots()
-ax4.plot(t, B, label="B")
+
+# Bas droite : insertion des barres en pourcentage
+ax4.plot(th, B*100, label="B")
+ax4.set_ylim(0, 100)
+ax4.set_title("Insertion des barres")
+ax4.set_xlabel("Temps (h)")
+ax4.set_ylabel("Barres insérées (%)")
 ax4.legend()
 ax4.grid()
-P= k*U*N*0.2174*1.66053906892e-27*np.square(constants.c)
-fig5, ax5 = plt.subplots()
-ax5.plot(t, P, label="Power")
-ax5.legend()
-ax5.grid()
 
-
+fig.tight_layout()
 plt.show()
