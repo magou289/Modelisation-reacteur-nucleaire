@@ -1,4 +1,5 @@
 import numpy as np
+from scipy import constants
 from scipy.integrate import solve_ivp
 import matplotlib.pyplot as plt
 
@@ -82,6 +83,11 @@ fig4, ax4 = plt.subplots()
 ax4.plot(t, B, label="B")
 ax4.legend()
 ax4.grid()
+P= k*U*N*0.2174*1.66053906892e-27*np.square(constants.c)
+fig5, ax5 = plt.subplots()
+ax5.plot(t, P, label="Power")
+ax5.legend()
+ax5.grid()
 
 
 plt.show()
