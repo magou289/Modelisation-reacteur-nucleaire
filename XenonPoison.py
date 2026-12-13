@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 
 
 def B_func(N,N_max):
-    return N/N_max
+    return N/N_max*0.01
 
 
 def small_reactor_model(t, y, k, a1, a2, nubar, b1, b2, c, l, N_max):
